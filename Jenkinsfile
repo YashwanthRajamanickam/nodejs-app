@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     tools {
-        nodejs 'Node-20.19.3'
+        nodejs 'NodeJS 22.18.0'
     }
 
     environment {
